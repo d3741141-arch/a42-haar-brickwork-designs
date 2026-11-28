@@ -6,7 +6,7 @@ This first edition is available for independent review and may be revised in res
 
 **Verification environment:** Lean **4.19.0** and Mathlib **`c44e0c8ee63ca166450922a373c7409c5d26b00b`**. The project proves the result in Lean from an explicit spectral-gap hypothesis.
 
-For every fixed replica order $k$, the paper gives an analytic proof candidate for A42 using the two-layer group gap of Baer and Haah. The circuit is the ordinary alternating open-chain circuit with independent Haar $U(4)$ gates. Its two-sided CP-relative error is at most $\varepsilon$ at every integer depth $d\ge C_k\log(N/\varepsilon)$, for $N\ge2$, either first matching, and every finite ancilla. The main intermediate result is a bound on the physical partial trace of the squared moment defect with a normalized constant independent of $N$. [Read the paper](A42-manuscript.pdf) · [Problem A42](https://openquantumproblems.com/p/A42)
+For every fixed replica order $k$, the paper gives a candidate proof for the shallow relative-error design question in the *Open Quantum Problems* catalogue (entry A42), using the two-layer group gap of Baer and Haah. The circuit is the ordinary alternating open-chain circuit with independent Haar $U(4)$ gates. Its two-sided CP-relative error is at most $\varepsilon$ at every integer depth $d\ge C_k\log(N/\varepsilon)$, for $N\ge2$, either first matching, and every finite ancilla. The main intermediate result is a bound on the physical partial trace of the squared moment defect with a normalized constant independent of $N$. [Read the paper](A42-manuscript.pdf) · [Problem A42](https://openquantumproblems.com/p/A42)
 
 ## Read or edit the paper
 
