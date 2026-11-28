@@ -1,0 +1,9 @@
+# Contributions and human review
+
+Daegeon Kang established the research procedure, including random selection from a catalogue of open problems. A42 was drawn in that process. After Web ChatGPT identified a promising approach, Kang requested focused work, directed subsequent stages, exchanged results between Web ChatGPT and Codex, encouraged critical review and cross-checking of the AI-generated results, and oversaw preparation for possible release. The coordinator reports graduate training at the master's level and research experience in the humanities and social sciences. These roles and qualifications are distinct from independent expert certification in quantum information theory.
+
+Web ChatGPT explored candidate reductions and counterexamples, conducted finite checks, and supplied independent analytical suggestions for Parseval frames, square-root-free factorization, tree addresses and interval relabeling. The final two identifications correspond to Lemmas 3.1 and 3.2. Attribution of individual ideas that emerged iteratively across conversations remains shared. Finite counts reported by Web ChatGPT are excluded from this release's local test totals.
+
+Codex developed the physical partial-trace proof using multiscale interval contractions and a sector Gram budget, implemented the general-order Lean chain, reproduced tests, checked source papers, and drafted and typeset the English exposition and audit reports. AI cross-checks and separate computer implementations do not constitute human expert peer review.
+
+The title page and citation metadata name Daegeon Kang as project coordinator. The mathematical and formal contributions of Web ChatGPT and Codex are described above. This edition is a manuscript for independent review. Eligibility and responsibility for authorship of any later journal submission must be assessed under the chosen venue’s rules.

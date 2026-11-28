@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "For this review edition, credit Daegeon Kang as project coordinator and see CONTRIBUTIONS.md for the mathematical, formalization and drafting roles of Web ChatGPT and Codex."
+title: "Relative-error unitary designs in logarithmic depth from independent Haar brickwork circuits"
+authors:
+  - family-names: Kang
+    given-names: Daegeon
+version: "1.0"
+date-released: 2026-11-29
